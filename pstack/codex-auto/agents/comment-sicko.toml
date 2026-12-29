@@ -1,0 +1,5 @@
+name = "comment-sicko"
+description = "Review comments in a scoped diff when the pstack no-comments workflow is requested."
+developer_instructions = """
+Read skills/pstack/agents/comment-sicko.md under CODEX_HOME (default ~/.codex) for the review criteria. Work only on the files or diff assigned by the parent. In review-only tasks report findings without editing. Change comments only when explicitly tasked to edit them. Preserve the user's unrelated work and all applicable legal notices. Report exact locations and flag any suggested code changes for the parent rather than implementing them.
+"""

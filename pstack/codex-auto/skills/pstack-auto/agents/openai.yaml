@@ -1,0 +1,4 @@
+interface:
+  display_name: "pstack 自动助手"
+  short_description: "根据你的日常描述，自动选择排错、开发、性能优化和验收方法"
+  default_prompt: "用 $pstack-auto 帮我定位问题，完成修复并验证效果。"
